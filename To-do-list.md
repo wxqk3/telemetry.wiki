@@ -1,13 +1,13 @@
-This semester:<br />
+##This semester:<br />
 -get hardware working<br />
 -raw data site<br />
 
-Oct:<br />
+##Oct:<br />
 -Get Ardoinos/Shields<br />
 
-Nov:<br />
+##Nov:<br />
 -Hardware functional<br />
 -Buy storage<br />
 
-Dec:<br />
+##Dec:<br />
 -Barebones WebApp<br />
