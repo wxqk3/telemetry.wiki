@@ -1,1 +1,2 @@
 Welcome to the Capstone-Team wiki!
+Use hardware to get the real time raw data from the running vehicle, upload to firebase, then use python to decode. After that, download the data from firebase, to do data real time Visualization in the web
